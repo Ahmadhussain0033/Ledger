@@ -66,5 +66,5 @@
 ---
 
 <div align="center">
-<sub><b>Hexoro 2026</b></sub>
+<sub><b>Hexoro 2027</b></sub>
 </div>
